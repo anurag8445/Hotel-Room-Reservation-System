@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hotel Room Reservation System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h1>Hotel Room Reservation System</h1>
+
+<div class="controls">
+  <input type="number" id="roomCount" min="1" max="5" placeholder="Enter rooms (1-5)" />
+  <button onclick="bookRooms()">Book Rooms</button>
+  <button onclick="generateRandomOccupancy()">Random Occupancy</button>
+  <button onclick="resetAll()">Reset</button>
+</div>
+
+<div id="hotel"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
