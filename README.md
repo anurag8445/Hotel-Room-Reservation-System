@@ -23,7 +23,7 @@
 3. Click "Book Rooms"
 
 ## Live Demo
-(Attach deployed URL here)
+(hotelroomreservationsystem02.netlify.app)
 
 ## Author
-Your Name
+Anurag Kashyap
